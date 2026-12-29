@@ -67,6 +67,8 @@ function resto() {
 
     // Caixinha branca aparece para mostrar o resultado de sucesso
     document.querySelector('.container-resultado').style.display = 'block';
+    // Mostra o botão de limpar
+    document.getElementById('btn-limpar').style.display = 'inline-block';
 }
 // função de limpar campos
 function limpar() {
@@ -80,6 +82,7 @@ function limpar() {
    localStorage.removeItem("ultimoResto");
    document.getElementById('numero1').focus();
    document.querySelector('.container-resultado').style.display = 'none';    // esconde caixinha branca
+    document.getElementById('btn-limpar').style.display = 'none';
 }
 // função de modo noturno
 function toggleDarkMode() {
